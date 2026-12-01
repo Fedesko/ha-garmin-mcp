@@ -1,0 +1,14 @@
+{
+  "domain": "garmin_mcp_proxy",
+  "name": "Garmin MCP Proxy",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["http", "webhook"],
+  "after_dependencies": ["cloud"],
+  "documentation": "https://github.com/Fedesko/ha-garmin-mcp",
+  "iot_class": "local_push",
+  "integration_type": "service",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

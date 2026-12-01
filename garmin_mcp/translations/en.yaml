@@ -1,0 +1,13 @@
+configuration:
+  garmin_email:
+    name: Garmin e-mail
+    description: E-mail you use to sign in to Garmin Connect.
+  garmin_password:
+    name: Garmin password
+    description: Stored only in this add-on's settings on your Home Assistant.
+  tool_profile:
+    name: Tool set
+    description: Which Garmin tools Claude sees. "all" = everything (~150 tools), "workouts" = workouts and calendar, "health" = health data.
+  garmin_china:
+    name: Garmin China account
+    description: Turn on only if your account is on garmin.cn.

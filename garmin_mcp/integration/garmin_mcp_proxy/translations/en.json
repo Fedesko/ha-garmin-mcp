@@ -1,0 +1,14 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Garmin MCP Proxy",
+        "description": "Connects the Garmin MCP add-on to a secret webhook address that Claude can reach through Nabu Casa. After submitting, the address appears in your notifications."
+      }
+    },
+    "abort": {
+      "addon_not_running": "Start the Garmin MCP add-on first (it writes the settings this integration needs), then restart Home Assistant.",
+      "single_instance_allowed": "Garmin MCP Proxy is already set up."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+name: Garmin MCP
+version: "0.1.0"
+slug: garmin_mcp
+description: Garmin Connect MCP server for Claude (data + workouts), reachable through Nabu Casa
+url: https://github.com/Fedesko/ha-garmin-mcp
+arch:
+  - aarch64
+  - amd64
+init: false
+stdin: true
+startup: application
+boot: auto
+map:
+  - homeassistant_config:rw
+options:
+  garmin_email: ""
+  garmin_password: ""
+  tool_profile: all
+  garmin_china: false
+schema:
+  garmin_email: str
+  garmin_password: password
+  tool_profile: list(all|minimal|health|activities|workouts|training|nutrition)
+  garmin_china: bool
